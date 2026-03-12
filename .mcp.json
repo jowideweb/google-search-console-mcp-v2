@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "gsc": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        ".",
+        "python",
+        "server/gsc_server.py"
+      ],
+      "env": {
+        "GSC_CREDENTIALS_PATH": "./credentials/service_account.json",
+        "GSC_SKIP_OAUTH": "true",
+        "GSC_DATA_STATE": "all",
+        "GSC_CACHE_TTL_HOURS": "6",
+        "GSC_MAX_ROWS": "25000",
+        "GA4_PROPERTY_ID": ""
+      }
+    }
+  }
+}
