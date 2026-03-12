@@ -1,12 +1,8 @@
 {
   "mcpServers": {
     "gsc": {
-      "command": "uv",
+      "command": "python",
       "args": [
-        "run",
-        "--directory",
-        ".",
-        "python",
         "server/gsc_server.py"
       ],
       "env": {

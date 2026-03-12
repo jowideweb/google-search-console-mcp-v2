@@ -1,0 +1,12 @@
+[project]
+name = "gsc-mcp-server"
+version = "2.0.0"
+description = "MCP Server local pour Google Search Console + Google Analytics 4"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.0.0",
+    "google-auth>=2.0.0",
+    "google-analytics-data>=0.18.0",
+    "mcp>=1.6.0",
+    "python-dotenv>=1.0.0",
+]
